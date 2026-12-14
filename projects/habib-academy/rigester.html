@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+</head>
+<body>
+    <!-- تسجيل طالب جديد -->
+     <main>
+        <!-- بيانات التسجيل -->
+         <section class="login">
+            <form action="" method="post">
+                <fieldset>
+                    <legend>Login</legend>
+                    <div>
+                        <label for="fullname">Full Name:</label>
+                        <input type="text" id="fullname" placeholder="Enter your Fullname" name="fullname" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" placeholder="Enter your Email" name="email" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="birth">Date of Birth:</label>
+                        <input type="date" id="birth" name="birth" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label>Gender:</label>
+                    </div>
+                    <br>
+                    <div>
+                        <input type="radio" id="male" name="gender" value="male">
+                        <label for="male">Male</label>
+                    </div>
+                    <br>
+                    <div>
+                        <input type="radio" id="female" name="gender" value="female">
+                        <label for="female">Female</label>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="course">Choose a Course:</label>
+                        <select id="course" name="course" required>
+                            <option value="python">Python for Beginners</option>
+                            <option value="fullstack">Full-Stack Web Development</option>
+                            <option value="ai">AI & Machine Learning</option>
+                        </select>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="notes">Additional Notes:</label>
+                    </div>
+                    <br>
+                    <div>
+                        <textarea id="notes" name="notes" rows="5"></textarea>
+                    </div>
+                    <br>
+                    <div>
+                        <input type="submit" value="Register">
+                    </div>
+                </fieldset>
+            </form>
+            <br>
+            <a href="index.html" type="button">Back to Home Page</a>
+         </section>
+     </main>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title description">
+  <title id="title">Habib Academy</title>
+  <desc id="description">An original illustration of an online learning platform.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#102c3b"/>
+      <stop offset="1" stop-color="#245e55"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#eef6ed"/>
+      <stop offset="1" stop-color="#d8e9df"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="600" fill="url(#background)"/>
+  <circle cx="744" cy="93" r="155" fill="#6ac6a0" opacity=".12"/>
+  <circle cx="151" cy="515" r="210" fill="#93d9c2" opacity=".09"/>
+  <text x="74" y="106" fill="#a9e7cb" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="5">ONLINE LEARNING</text>
+  <text x="74" y="170" fill="#fff" font-family="Arial, sans-serif" font-size="48" font-weight="700">Habib Academy</text>
+  <rect x="74" y="222" width="752" height="290" rx="26" fill="url(#screen)"/>
+  <rect x="103" y="249" width="694" height="40" rx="12" fill="#fff"/>
+  <circle cx="126" cy="269" r="6" fill="#e1a95a"/>
+  <circle cx="146" cy="269" r="6" fill="#79b38a"/>
+  <circle cx="166" cy="269" r="6" fill="#7fa9c8"/>
+  <rect x="110" y="318" width="200" height="163" rx="18" fill="#d2e7db"/>
+  <rect x="350" y="318" width="200" height="163" rx="18" fill="#e7dfc7"/>
+  <rect x="590" y="318" width="200" height="163" rx="18" fill="#d5e0ed"/>
+  <path d="M167 380h86M167 405h58M405 380h88M405 405h66M645 380h88M645 405h54" stroke="#47745e" stroke-linecap="round" stroke-width="9"/>
+  <circle cx="209" cy="350" r="17" fill="#6aa987"/>
+  <circle cx="449" cy="350" r="17" fill="#d6aa59"/>
+  <circle cx="689" cy="350" r="17" fill="#789bb7"/>
+  <text x="450" y="557" fill="#d8f1e4" font-family="Arial, sans-serif" font-size="19" text-anchor="middle" letter-spacing="2">LEARN • BUILD • GROW</text>
+</svg>

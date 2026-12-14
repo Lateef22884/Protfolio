@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check out Page</title>
+</head>
+<body>
+    <!-- تفاصيل ادفع -->
+     <main>
+        <!-- بيانات الدفع -->
+        <section class="payment-information">
+            <form action="confirmation.html" method="post">
+                <fieldset>
+                    <legend>Check Out</legend>
+                    <div>
+                        <label for="fullname">Full Name:</label>
+                        <input type="text" id="fullname" placeholder="Enter your Fullname" name="fullname" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" placeholder="Enter your Email" name="email" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="card">Card Number:</label>
+                        <input type="number" id="card" placeholder="Enter your Card Number" name="card" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="date">Expiry Date:</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <br>
+                    <div>
+                        <label for="cvv">CVV:</label>
+                        <input type="password" id="cvv" placeholder="Enter Your CVV" name="cvv" required>
+                    </div>
+                    <br>
+                    <div>
+                        <input type="submit" value="Pay Now">
+                    </div>
+                </fieldset>
+            </form>
+            <br>
+
+            <!-- ملخص الطلب -->
+            <article class="order">
+               <table border="10">
+                   <thead>
+                       <tr>
+                           <th>Order</th>
+                           <th>Course</th>
+                           <th>Amount Paid</th>
+                           <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#12345</td>
+                            <td>Full-Stack Web Development</td>
+                            <td>4500 EGP</td>
+                            <td>Aug 27, 2026</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <br>
+                <a href="index.html" type="button">Back to Home Page</a>
+            </article>
+        </section>
+     </main>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="deep-green" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#1b3028"/>
+      <stop offset="1" stop-color="#315b43"/>
+    </linearGradient>
+    <pattern id="dot-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="2" fill="#d8e8dc" fill-opacity=".52"/>
+    </pattern>
+  </defs>
+  <circle cx="1470" cy="128" r="280" fill="url(#deep-green)" fill-opacity=".9"/>
+  <circle cx="1470" cy="128" r="218" fill="none" stroke="#a9cbb2" stroke-opacity=".7" stroke-width="3"/>
+  <circle cx="1470" cy="128" r="164" fill="none" stroke="#a9cbb2" stroke-opacity=".34" stroke-width="2"/>
+  <path d="M1600 388c-151 67-222 184-190 293 24 83 92 139 190 185V388Z" fill="#192c24" fill-opacity=".76"/>
+  <path d="M1600 488c-95 56-138 130-119 208 13 54 57 99 119 134V488Z" fill="#477b57" fill-opacity=".7"/>
+  <rect x="1280" y="350" width="320" height="420" fill="url(#dot-grid)" opacity=".44"/>
+  <circle cx="104" cy="940" r="225" fill="#192c24" fill-opacity=".35"/>
+  <circle cx="104" cy="940" r="158" fill="none" stroke="#83ad8c" stroke-opacity=".55" stroke-width="3"/>
+  <path d="M0 684c92-35 177-19 232 40" fill="none" stroke="#a9cbb2" stroke-opacity=".18" stroke-width="18" stroke-linecap="round"/>
+</svg>
